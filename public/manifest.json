@@ -1,0 +1,17 @@
+{
+    "name": "Summit Seeding",
+    "short_name": "Summit Seeding",
+    "description": "Professional hydroseeding, erosion control, and land reclamation services in Utah and the Intermountain West.",
+    "start_url": "/",
+    "display": "standalone",
+    "background_color": "#ffffff",
+    "theme_color": "#166534",
+    "icons": [
+        {
+            "src": "/images/summit_seeding_logo.svg",
+            "sizes": "any",
+            "type": "image/svg+xml",
+            "purpose": "any"
+        }
+    ]
+}

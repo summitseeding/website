@@ -1,0 +1,113 @@
+import Link from "next/link";
+
+export const metadata = {
+    title: "Erosion Control Care",
+    description: "Learn how to maintain and monitor your erosion control systems to protect your property and ensure environmental compliance.",
+};
+
+export default function ErosionControlCarePage() {
+    return (
+        <div className="bg-white py-24 sm:py-32">
+            <div className="mx-auto max-w-4xl px-6 lg:px-8">
+                {/* Breadcrumb */}
+                <nav className="flex mb-8" aria-label="Breadcrumb">
+                    <ol className="inline-flex items-center space-x-1 md:space-x-3">
+                        <li className="inline-flex items-center">
+                            <Link href="/" className="inline-flex items-center text-sm font-medium text-gray-700 hover:text-primary-600">
+                                Home
+                            </Link>
+                        </li>
+                        <li>
+                            <div className="flex items-center">
+                                <svg className="w-3 h-3 text-gray-400 mx-1" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 6 10">
+                                    <path stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="m1 9 4-4-4-4" />
+                                </svg>
+                                <Link href="/customer-hub" className="ml-1 text-sm font-medium text-gray-700 hover:text-primary-600">
+                                    Customer Hub
+                                </Link>
+                            </div>
+                        </li>
+                        <li aria-current="page">
+                            <div className="flex items-center">
+                                <svg className="w-3 h-3 text-gray-400 mx-1" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 6 10">
+                                    <path stroke="currentColor" strokeLinecap="round" strokeLinejoin="round" strokeWidth="2" d="m1 9 4-4-4-4" />
+                                </svg>
+                                <span className="ml-1 text-sm font-medium text-gray-500">Erosion Control Care</span>
+                            </div>
+                        </li>
+                    </ol>
+                </nav>
+
+                {/* Header */}
+                <div className="mb-12">
+                    <h1 className="text-4xl font-serif font-bold tracking-tight text-gray-900 sm:text-5xl mb-6">
+                        Erosion Control Care Guide
+                    </h1>
+                    <p className="text-xl leading-8 text-gray-600">
+                        Maintaining your erosion control systems is essential for protecting your property and staying compliant with environmental regulations. Learn best practices for inspection and maintenance.
+                    </p>
+                </div>
+
+                {/* Content Placeholder */}
+                <div className="prose prose-lg max-w-none">
+                    <div className="bg-primary-50 border-l-4 border-primary-600 p-6 mb-8">
+                        <p className="text-sm font-semibold text-primary-900 mb-2">Content Coming Soon</p>
+                        <p className="text-sm text-primary-800">
+                            This page is currently under development. We're creating detailed guidance on maintaining your erosion control systems for maximum effectiveness.
+                        </p>
+                    </div>
+
+                    <h2 className="text-2xl font-serif font-bold text-gray-900 mt-12 mb-4">Topics We'll Cover:</h2>
+                    <ul className="space-y-3 text-gray-600">
+                        <li className="flex items-start">
+                            <svg className="h-6 w-6 text-primary-600 mr-3 mt-0.5" fill="none" viewBox="0 0 24 24" strokeWidth="2" stroke="currentColor">
+                                <path strokeLinecap="round" strokeLinejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                            </svg>
+                            <span>Regular inspection protocols and schedules</span>
+                        </li>
+                        <li className="flex items-start">
+                            <svg className="h-6 w-6 text-primary-600 mr-3 mt-0.5" fill="none" viewBox="0 0 24 24" strokeWidth="2" stroke="currentColor">
+                                <path strokeLinecap="round" strokeLinejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                            </svg>
+                            <span>Maintaining straw wattles and erosion blankets</span>
+                        </li>
+                        <li className="flex items-start">
+                            <svg className="h-6 w-6 text-primary-600 mr-3 mt-0.5" fill="none" viewBox="0 0 24 24" strokeWidth="2" stroke="currentColor">
+                                <path strokeLinecap="round" strokeLinejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                            </svg>
+                            <span>Storm water management and sediment control</span>
+                        </li>
+                        <li className="flex items-start">
+                            <svg className="h-6 w-6 text-primary-600 mr-3 mt-0.5" fill="none" viewBox="0 0 24 24" strokeWidth="2" stroke="currentColor">
+                                <path strokeLinecap="round" strokeLinejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                            </svg>
+                            <span>SWPPP compliance and documentation</span>
+                        </li>
+                        <li className="flex items-start">
+                            <svg className="h-6 w-6 text-primary-600 mr-3 mt-0.5" fill="none" viewBox="0 0 24 24" strokeWidth="2" stroke="currentColor">
+                                <path strokeLinecap="round" strokeLinejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                            </svg>
+                            <span>Repair and replacement guidelines</span>
+                        </li>
+                    </ul>
+                </div>
+
+                {/* CTA */}
+                <div className="mt-16 rounded-2xl bg-gray-50 p-8 text-center">
+                    <h2 className="text-2xl font-serif font-bold text-gray-900 mb-4">
+                        Need Professional Inspection?
+                    </h2>
+                    <p className="text-gray-600 mb-6 max-w-2xl mx-auto">
+                        Our team can perform comprehensive erosion control inspections and provide maintenance services to keep your systems working effectively.
+                    </p>
+                    <Link
+                        href="/contact"
+                        className="inline-flex items-center rounded-md bg-primary-600 px-6 py-3 text-sm font-semibold text-white shadow-sm hover:bg-primary-500 transition-colors"
+                    >
+                        Contact Us
+                    </Link>
+                </div>
+            </div>
+        </div>
+    );
+}
