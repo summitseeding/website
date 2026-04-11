@@ -1,8 +1,8 @@
 import ContactForm from "@/components/ContactForm";
 
 export const metadata = {
-    title: "Request a Bid",
-    description: "Request a bid for your hydroseeding or land reclamation project. Contact Summit Seeding today.",
+    title: "Request a Quote",
+    description: "Request a quote for your hydroseeding or land reclamation project. Contact Summit Seeding today.",
 };
 
 export default function ContactPage() {
@@ -44,7 +44,7 @@ export default function ContactPage() {
 
                         </dl>
                     </div>
-                    <ContactForm subject="New Bid Request — Summit Seeding Website" nameLabel="Name" />
+                    <ContactForm subject="New Quote Request — Summit Seeding Website" nameLabel="Name" />
                 </div>
             </div>
         </div>

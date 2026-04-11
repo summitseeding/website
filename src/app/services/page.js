@@ -5,7 +5,7 @@ const services = [
     {
         title: "Native Grass Seeding",
         slug: "native-grass-seeding",
-        description: "We specialize in establishing locally adapted native grasses and wildflowers that thrive in Utah's diverse climates. Whether you're restoring rangeland, reclaiming a disturbed site, or creating a low-maintenance natural landscape, our custom native seed mixes promote lasting ecological health, support pollinators, and reduce long-term maintenance costs.",
+        description: "We specialize in planting locally adapted native grasses and wildflowers that thrive in Utah's diverse climates. Whether you're restoring rangeland, reclaiming a disturbed site, or creating a low-maintenance natural landscape, our custom native seed mixes promote lasting ecological health, support pollinators, and reduce long-term maintenance costs.",
         image: "/images/field-rehabilitation-seeding.jpg",
         imageAlt: "Native grass seeding on a restored landscape",
     },
@@ -26,7 +26,7 @@ const services = [
     {
         title: "Drill Seeding",
         slug: "drill-seeding",
-        description: "Drill seeding places seed at precise, consistent depths using mechanical drills — making it the go-to method for large acreage, rangeland restoration, and flat terrain. This technique maximizes seed-to-soil contact and germination rates while minimizing seed waste, delivering reliable stand establishment across expansive areas.",
+        description: "Drill seeding places seed at precise, consistent depths using mechanical drills — making it the go-to method for large acreage, rangeland restoration, and flat terrain. This technique maximizes seed-to-soil contact and germination rates while minimizing seed waste, delivering reliable stand establishment across open areas.",
         image: "/images/soil-testing-field.jpg",
         imageAlt: "Drill seeding equipment working on open rangeland",
     },
@@ -73,15 +73,13 @@ function ServiceCard({ service }) {
                         {service.title}
                     </Link>
                 </h3>
-                <Link href={`/services/${service.slug}`} className="block mt-4">
-                    <p className="text-base leading-7 text-gray-600 transition-colors cursor-pointer group-hover/link:text-gray-900">
-                        {service.description}
-                    </p>
-                </Link>
+                <p className="mt-4 text-base leading-7 text-gray-600">
+                    {service.description}
+                </p>
             </div>
             <p className="mt-auto pt-6 relative z-10">
                 <Link href="/contact" className="text-sm font-semibold leading-6 text-primary-600 hover:text-primary-500 transition-colors">
-                    Request a bid for {service.title} <span aria-hidden="true">→</span>
+                    Request a quote for {service.title} <span aria-hidden="true">→</span>
                 </Link>
             </p>
         </div>

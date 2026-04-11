@@ -35,7 +35,7 @@ export const servicePages = [
             "Reduced long-term maintenance compared to non-native alternatives",
         ],
         processHeading: "Our Native Seeding Process",
-        processContent: "Every successful native seeding project begins with a thorough, on-site environmental assessment. We evaluate critical factors including soil composition, slope grade, sun exposure, existing remnant vegetation, and hydrological patterns to design a resilient seed mix that will thrive in your specific conditions. Our experienced team works directly with certified seed suppliers to source locally adapted native grass, forb, and wildflower varieties that boast high purity and germination rates. We then meticulously prepare the site using appropriate methods—ranging from mechanical soil preparation and decompaction to the precise chemical treatment of invasive species. Finally, we apply the custom seed blend through advanced hydroseeding, drill seeding, or broadcast methods, depending entirely on the terrain accessibility and your specific project requirements.",
+        processContent: "Every successful native seeding project begins with a thorough, on-site environmental assessment. We evaluate critical factors including soil composition, slope grade, sun exposure, existing remnant vegetation, and hydrological patterns to design a resilient seed mix that will thrive in your specific conditions. Our experienced team works directly with certified seed suppliers to source locally adapted native grass, forb, and wildflower varieties that boast high purity and germination rates. We then apply the custom seed blend through advanced hydroseeding, drill seeding, or broadcast methods, depending entirely on the terrain accessibility and your specific project requirements.",
         applicationsHeading: "Common Applications",
         applications: [
             "Rangeland and pasture restoration",
@@ -46,6 +46,7 @@ export const servicePages = [
             "BLM and Forest Service compliance projects",
             "Water district and watershed protection",
             "Public parks and open space naturalization",
+            "Native Residential Landscapes",
         ],
         gallery: [
             img.fieldRehab, img.reclaimedValley, img.drought, img.intermountain,
@@ -62,9 +63,9 @@ export const servicePages = [
         heroImageAlt: "Turf grass hydroseeding application on a residential property",
         intro: "Transform your property with a lush, professionally seeded lawn at a fraction of the cost of traditional sod installation. Summit Seeding's premier turf grass seeding services utilize state-of-the-art hydroseeding technology to establish thick, resilient, and beautiful turf for residential homes, expansive commercial properties, municipal parks, and high-traffic athletic fields throughout Utah and the Rocky Mountain region. Our expert-selected turf blends are geographically matched to your local soil chemistry, seasonal climate variations, and intended land use to guarantee fast germination and lasting, verdant results. Skip the expensive sod and achieve a flawless, deep-rooted lawn designed specifically for your environment.",
         highlights: [
-            "50–80% more cost-effective than sod installation",
-            "Premium, climate-adapted turf grass blends for Utah conditions",
-            "Rapid germination — visible results in 5–7 days",
+            "Up to 80% cheaper than installed sod",
+            "Premium, climate-adapted or TWCA Certified turf grass blends for Utah conditions",
+            "Rapid germination — visible results in 10-14 days",
             "Uniform, seamless coverage with no seams or patchwork",
             "Superior root establishment compared to sod",
             "Ideal for residential lawns, sports turf, parks, and commercial grounds",
@@ -133,7 +134,7 @@ export const servicePages = [
         intro: "Drill seeding is universally recognized as the preferred, most reliable method for successfully establishing hardy vegetation across large-scale acreage, flat agricultural terrain, and expansive rangeland restoration projects. Summit Seeding operates state-of-the-art precision drill seeding equipment that mechanically places seed at optimal depths, maximizing crucial seed-to-soil contact and dramatically boosting germination rates while significantly minimizing expensive seed waste. For expansive ranches, sprawling commercial properties, and government lands where operational efficiency and long-term reliability matter most, our drill seeding services deliver consistent, highly cost-effective agricultural and ecological results across hundreds of acres per day.",
         highlights: [
             "Precision depth control for optimal seed-to-soil contact",
-            "Highly efficient for large acreage — hundreds of acres per day",
+            "Highly efficient for large acreage",
             "Minimizes seed waste compared to broadcast methods",
             "Configurable row spacing for diverse seed mixes",
             "Effective in rangeland, agricultural, and reclamation applications",
@@ -210,7 +211,7 @@ export const servicePages = [
             "Long-term compliance monitoring and reporting",
         ],
         processHeading: "Our Reclamation Process",
-        processContent: "Achieving successful land reclamation demands a meticulously planned, multi-phased engineering and biological approach. We initiate every project with a detailed, scientific site assessment and comprehensive reclamation plan, actively collaborating with managing regulatory agencies and key project stakeholders to clearly define firm success criteria. Once approved, our heavy equipment team expertly executes large-scale soil preparation and earthwork—including necessary contour grading, nutrient-rich topsoil replacement, and targeted chemical or organic soil amendments. This foundational work is immediately followed by strategic, high-density revegetation using advanced hydroseeding, precision drill seeding, or the exact transplanting of mature native species. Simultaneously, we install heavy-duty erosion control measures to physically protect the vulnerable site during the critical root establishment phase. Finally, we provide steadfast, ongoing ecological monitoring, aggressive weed management, and responsive adaptive management to guarantee the reclamation fully satisfies every legal performance standard.",
+        processContent: "Achieving successful land reclamation demands a meticulously planned, multi-phased engineering and biological approach. We initiate every project with a detailed, scientific site assessment and comprehensive reclamation plan, actively collaborating with managing regulatory agencies and key project stakeholders to clearly define firm success criteria. Once approved, we coordinate with your site preparation team to ensure all earthwork, contour grading, and topsoil placement are completed to exact specifications before we begin our high-density revegetation process. This work is immediately followed by strategic, high-density revegetation using advanced hydroseeding, precision drill seeding, or the exact transplanting of mature native species. Simultaneously, we install heavy-duty erosion control measures to physically protect the vulnerable site during the critical root establishment phase. Finally, we provide steadfast, ongoing ecological monitoring, aggressive weed management, and responsive adaptive management to guarantee the reclamation fully satisfies every legal performance standard.",
         applicationsHeading: "Common Applications",
 
         applications: [

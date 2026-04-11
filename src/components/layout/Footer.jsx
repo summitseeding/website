@@ -197,7 +197,7 @@ export default function Footer() {
                 </div>
                 <div className="mt-16 border-t border-white/10 pt-8 sm:mt-20 lg:mt-24">
                     <p className="text-xs leading-5 text-gray-400 text-center">
-                        &copy; {new Date().getFullYear()} Summit Seeding. All rights reserved.
+                        &copy; 2026 Summit Seeding LLC. All rights reserved.
                         <span className="mx-2">|</span>
                         <Link href="/privacy-policy" className="hover:text-gray-300">Privacy Policy</Link>
                     </p>

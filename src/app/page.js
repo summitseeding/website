@@ -28,7 +28,7 @@ const services = [
 export const metadata = {
   title: "Expert Hydroseeding & Erosion Control",
   description:
-    "Summit Seeding offers professional hydroseeding, erosion control, and land reclamation services in Utah and the Rocky Mountain region. Request a bid today.",
+    "Summit Seeding offers professional hydroseeding, erosion control, and land reclamation services in Utah and the Rocky Mountain region. Request a quote today.",
   openGraph: {
     title: "Expert Hydroseeding & Erosion Control",
     description:
@@ -55,8 +55,8 @@ export default function Home() {
         <div className="mx-auto max-w-7xl px-6 py-16 sm:py-24 lg:px-8 lg:py-28 animate-fade-in-up">
           <div className="mx-auto max-w-2xl lg:mx-0">
             <h1 className="text-4xl font-serif font-bold tracking-tight sm:text-6xl text-shadow-lg break-words leading-tight">
-              Cultivating Nature, <br />
-              <span className="text-primary-400">Engineering Solutions.</span>
+              Restoring Nature, <br />
+              <span className="text-primary-400">Growing Tomorrow.</span>
             </h1>
             <p className="mt-6 text-lg leading-8 text-gray-100 max-w-full text-shadow-sm font-medium">
               Summit Seeding provides premier hydroseeding, erosion control, and land reclamation services across the Rocky Mountain region.
@@ -66,7 +66,7 @@ export default function Home() {
                 href="/contact"
                 className="rounded-md bg-primary-600 px-3.5 py-2.5 text-sm font-semibold text-white shadow-sm hover:bg-primary-500 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary-600 transition-all hover:scale-105"
               >
-                Request a Bid
+                Request a Quote
               </Link>
               <Link href="/services" className="text-sm font-semibold leading-6 text-white hover:text-primary-200 transition-colors">
                 Explore Our Services <span aria-hidden="true">→</span>
@@ -81,7 +81,7 @@ export default function Home() {
         <div className="mx-auto max-w-xl text-center">
           <h2 className="text-3xl font-serif font-bold tracking-tight text-gray-900 sm:text-4xl">Our Expertise</h2>
           <p className="mt-6 text-lg leading-8 text-gray-600">
-            We combine environmental science with engineering precision to deliver lasting results for every project.
+            We combine over 30 years of seeding and reclamation experience to deliver lasting results for every project.
           </p>
         </div>
 
@@ -107,9 +107,7 @@ export default function Home() {
                     {service.title}
                   </Link>
                 </h3>
-                <Link href={service.href} className="block mt-5">
-                  <p className="line-clamp-3 text-sm leading-6 text-gray-600 transition-colors cursor-pointer group-hover/link:text-gray-900">{service.description}</p>
-                </Link>
+                <p className="mt-5 line-clamp-3 text-sm leading-6 text-gray-600">{service.description}</p>
               </div>
             </article>
           ))}
@@ -119,10 +117,10 @@ export default function Home() {
       {/* Testimonials Section */}
       <div className="bg-primary-50 py-20 sm:py-28">
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
-          <div className="mx-auto max-w-2xl text-center">
+          <div className="mx-auto max-w-2xl lg:max-w-none text-center">
             <h2 className="text-3xl font-serif font-bold tracking-tight text-gray-900 sm:text-4xl">What Our Clients Say</h2>
-            <p className="mt-2 text-lg leading-8 text-gray-600">
-              Trusted by homeowners, developers, and municipalities across the region.
+            <p className="mt-2 text-lg leading-8 text-gray-600 lg:whitespace-nowrap">
+              Trusted by homeowners, developers, general contractors and municipalities across the region.
             </p>
           </div>
           <div className="mx-auto mt-16 max-w-2xl sm:mt-20 lg:mx-0 lg:max-w-none">

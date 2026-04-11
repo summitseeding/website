@@ -51,7 +51,7 @@ const faqs = [
     },
     {
         question: "How do I prepare my property before hydroseeding?",
-        answer: "Preparation is key to great results. We recommend removing debris and large rocks, grading the soil to the desired contour, and loosening the top 2–4 inches of soil. For slope stabilization projects, additional preparation like terracing or erosion blanket installation may be needed. Don't worry — our team handles all site assessment and preparation guidance as part of our service, whether it's a simple residential lawn or a complex roadside reclamation project.",
+        answer: "Preparation is key to great results. We recommend removing debris and large rocks, grading the soil to the desired contour, and loosening the top 2–4 inches of soil. For slope stabilization projects, additional preparation like terracing or erosion blanket installation may be needed. Don't worry — we provide comprehensive site assessment and clear preparation requirements for your contractor to ensure the terrain is perfectly primed for our seeding application, whether it's a simple residential lawn or a complex roadside reclamation project.",
     },
 ];
 
@@ -144,7 +144,7 @@ export default function FAQPage() {
                                 href="/contact"
                                 className="rounded-md bg-white px-3.5 py-2.5 text-sm font-semibold text-primary-900 shadow-sm hover:bg-primary-50 transition-all hover:scale-105"
                             >
-                                Request a Bid
+                                Request a Quote
                             </Link>
                             <Link href="/services" className="text-sm font-semibold leading-6 text-white hover:text-primary-200 transition-colors">
                                 Explore Our Services <span aria-hidden="true">→</span>

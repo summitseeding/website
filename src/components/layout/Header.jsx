@@ -112,7 +112,7 @@ export default function Header() {
                     </div>
                     <div className="hidden lg:flex">
                         <Link href="/contact" className="rounded-md bg-primary-600 px-3.5 py-2.5 text-[15.5px] font-semibold text-white shadow-sm hover:bg-primary-500 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary-600 transition-colors">
-                            Request a Bid
+                            Request a Quote
                         </Link>
                     </div>
                 </nav>
@@ -203,7 +203,7 @@ export default function Header() {
                                         className="-mx-3 block rounded-lg px-3 py-2.5 text-base font-semibold leading-7 text-white bg-primary-600 hover:bg-primary-500 transition-colors"
                                         onClick={closeMobileMenu}
                                     >
-                                        Request a Bid
+                                        Request a Quote
                                     </Link>
                                 </div>
                             </div>

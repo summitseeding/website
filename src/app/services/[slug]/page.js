@@ -114,14 +114,14 @@ export default async function ServiceDetailPage({ params }) {
                             Ready to get started with {service.title.toLowerCase()}?
                         </h2>
                         <p className="mx-auto mt-6 max-w-2xl text-lg leading-8 text-primary-200">
-                            Our team will assess your site, recommend the best approach, and provide a detailed, no-obligation bid for your project.
+                            Our team will assess your site, recommend the best approach, and provide a detailed, no-obligation quote for your project.
                         </p>
                         <div className="mt-10 flex items-center justify-center gap-x-6">
                             <Link
                                 href="/contact"
                                 className="rounded-md bg-white px-3.5 py-2.5 text-sm font-semibold text-primary-900 shadow-sm hover:bg-primary-50 transition-all hover:scale-105"
                             >
-                                Request a Bid
+                                Request a Quote
                             </Link>
                             <Link href="/services" className="text-sm font-semibold leading-6 text-white hover:text-primary-200 transition-colors">
                                 All Services <span aria-hidden="true">→</span>
