@@ -48,7 +48,7 @@ export default function CustomerHubPage() {
                         Customer Hub
                     </h1>
                     <p className="mt-6 text-lg leading-8 text-gray-600">
-                        Comprehensive guides to help you maintain and protect your investment. From hydroseeding aftercare to erosion control maintenance, we've got you covered.
+                        Comprehensive guides to help you maintain and protect your investment. From hydroseeding aftercare to erosion control maintenance, we&apos;ve got you covered.
                     </p>
                 </div>
 

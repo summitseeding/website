@@ -11,7 +11,7 @@ const navigation = [
         href: "/services",
         subItems: [
             { name: "Native Grass Seeding", href: "/services/native-grass-seeding" },
-            { name: "Turf Grass Seeding", href: "/services/turf-grass-seeding" },
+            { name: "Turfgrass Seeding", href: "/services/turf-grass-seeding" },
             { name: "Erosion Control", href: "/services/erosion-control" },
             { name: "Drill Seeding", href: "/services/drill-seeding" },
             { name: "Broadcast Seeding", href: "/services/broadcast-seeding" },
@@ -43,6 +43,7 @@ export default function Header() {
                 <nav className="mx-auto flex max-w-7xl items-center justify-between px-6 lg:px-8" aria-label="Global">
                     <div className="flex">
                         <Link href="/" className="-m-1.5 p-1.5 flex items-center">
+                            {/* eslint-disable-next-line @next/next/no-img-element */}
                             <img src="/images/summit_seeding_logo.svg" alt="Summit Seeding" style={{ height: '30px' }} className="w-auto" />
                         </Link>
                     </div>
@@ -125,6 +126,7 @@ export default function Header() {
                     <div className="fixed inset-y-0 right-0 z-50 w-full overflow-y-auto bg-white px-6 py-6 sm:max-w-sm sm:ring-1 sm:ring-gray-900/10 shadow-xl animate-slide-in-right">
                         <div className="flex items-center justify-between">
                             <Link href="/" className="-m-1.5 p-1.5 flex items-center" onClick={closeMobileMenu}>
+                                {/* eslint-disable-next-line @next/next/no-img-element */}
                                 <img src="/images/summit_seeding_logo.svg" alt="Summit Seeding" style={{ height: '26px' }} className="w-auto" />
                             </Link>
                             <button

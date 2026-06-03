@@ -84,7 +84,7 @@ export default function Footer() {
             e.preventDefault();
 
             // Try to open the native app
-            window.location.href = appHref;
+            window.location.assign(appHref);
 
             // Fallback to web URL if app isn't installed
             setTimeout(() => {
@@ -102,6 +102,7 @@ export default function Footer() {
                 <div className="xl:grid xl:grid-cols-3 xl:gap-8">
                     <div className="space-y-8">
                         <Link href="/">
+                            {/* eslint-disable-next-line @next/next/no-img-element */}
                             <img src="/images/summit_seeding_logo_reverse.svg" alt="Summit Seeding" style={{ height: '40px' }} className="w-auto" />
                         </Link>
                         <p className="text-sm leading-6 text-gray-300">
@@ -147,7 +148,7 @@ export default function Footer() {
                                     </li>
                                     <li>
                                         <Link href="/services/turf-grass-seeding" className="text-sm leading-6 text-primary-500 hover:text-white transition-colors">
-                                            Turf Grass Seeding
+                                            Turfgrass Seeding
                                         </Link>
                                     </li>
                                     <li>

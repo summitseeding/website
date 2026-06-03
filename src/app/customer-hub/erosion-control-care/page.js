@@ -53,11 +53,11 @@ export default function ErosionControlCarePage() {
                     <div className="bg-primary-50 border-l-4 border-primary-600 p-6 mb-8">
                         <p className="text-sm font-semibold text-primary-900 mb-2">Content Coming Soon</p>
                         <p className="text-sm text-primary-800">
-                            This page is currently under development. We're creating detailed guidance on maintaining your erosion control systems for maximum effectiveness.
+                            This page is currently under development. We&apos;re creating detailed guidance on maintaining your erosion control systems for maximum effectiveness.
                         </p>
                     </div>
 
-                    <h2 className="text-2xl font-serif font-bold text-gray-900 mt-12 mb-4">Topics We'll Cover:</h2>
+                    <h2 className="text-2xl font-serif font-bold text-gray-900 mt-12 mb-4">Topics We&apos;ll Cover:</h2>
                     <ul className="space-y-3 text-gray-600">
                         <li className="flex items-start">
                             <svg className="h-6 w-6 text-primary-600 mr-3 mt-0.5" fill="none" viewBox="0 0 24 24" strokeWidth="2" stroke="currentColor">

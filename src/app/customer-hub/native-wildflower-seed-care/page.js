@@ -288,7 +288,7 @@ export default function NativeWildflowerSeedCarePage() {
                     <div className="bg-gray-50 rounded-lg p-8 border-l-4 border-primary-600">
                         <h2 className="text-2xl font-serif font-bold text-gray-900 mb-4">Questions?</h2>
                         <p className="text-gray-700 mb-6">
-                            Contact us anytime—we're here to help your native and wildflower seed thrive!
+                            Contact us anytime—we&apos;re here to help your native and wildflower seed thrive!
                         </p>
                         <div className="space-y-3">
                             <div className="flex items-center">

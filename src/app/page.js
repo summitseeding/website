@@ -10,15 +10,15 @@ const services = [
     href: "/services",
   },
   {
-    title: "Turf Grass Seeding",
-    description: "Establishing lush, durable lawns and sports turf using premium seed blends tailored to your climate and soil conditions.",
+    title: "Turfgrass Seeding",
+    description: "Establishing lush, durable lawns and sports turf using TWCA premium seed blends tailored to your climate and soil conditions.",
     image: "/images/hydroseeding.png",
-    imageAlt: "Turf grass hydroseeding application on a residential property",
+    imageAlt: "Turfgrass hydroseeding application on a residential property",
     href: "/services",
   },
   {
     title: "Erosion Control",
-    description: "Advanced solutions to protect your land from water and wind damage using sustainable, regulation-compliant methods.",
+    description: "Sustainable bonded fiber matrix erosion control that protects land from water and wind damage while providing a safer, wildlife-friendly alternative to erosion control blankets.",
     image: "/images/erosion-control.png",
     imageAlt: "Erosion control blankets installed on a steep slope",
     href: "/services",
@@ -44,7 +44,7 @@ export default function Home() {
       <div className="relative isolate overflow-hidden pt-24 text-white min-h-[45vh] flex items-center">
         <Image
           src="/images/reclaimed-mountain-valley-hydroseeded-native-grasses-restoration.jpg"
-          alt="Lush green mountain landscape"
+          alt="Restored mountain ecosystem with a winding river and meandering trail through a native landscape"
           fill
           className="absolute inset-0 -z-10 h-full w-full object-cover"
           sizes="100vw"
@@ -53,13 +53,13 @@ export default function Home() {
         <div className="absolute inset-0 -z-10 bg-gradient-to-b from-black/60 to-black/30" /> {/* Enhanced overlay */}
 
         <div className="mx-auto max-w-7xl px-6 py-16 sm:py-24 lg:px-8 lg:py-28 animate-fade-in-up">
-          <div className="mx-auto max-w-2xl lg:mx-0">
+          <div className="mx-auto max-w-2xl lg:max-w-4xl lg:mx-0">
             <h1 className="text-4xl font-serif font-bold tracking-tight sm:text-6xl text-shadow-lg break-words leading-tight">
-              Restoring Nature, <br />
-              <span className="text-primary-400">Growing Tomorrow.</span>
+              Practical Reclamation, <br />
+              <span className="text-primary-400">Proven Results.</span>
             </h1>
-            <p className="mt-6 text-lg leading-8 text-gray-100 max-w-full text-shadow-sm font-medium">
-              Summit Seeding provides premier hydroseeding, erosion control, and land reclamation services across the Rocky Mountain region.
+            <p className="mt-6 text-lg leading-8 text-gray-100 max-w-[570px] text-shadow-sm font-medium">
+              From residential turfgrass to large-scale reclamation, Summit Seeding sets the standard for hydroseeding and restoration across the Rocky Mountain Region.
             </p>
             <div className="mt-10 flex flex-wrap items-center gap-x-6 gap-y-4">
               <Link
@@ -78,10 +78,10 @@ export default function Home() {
 
       {/* Services Section */}
       <div className="mx-auto max-w-7xl px-6 py-20 sm:py-28 lg:px-8">
-        <div className="mx-auto max-w-xl text-center">
+        <div className="mx-auto max-w-2xl lg:max-w-4xl text-center">
           <h2 className="text-3xl font-serif font-bold tracking-tight text-gray-900 sm:text-4xl">Our Expertise</h2>
-          <p className="mt-6 text-lg leading-8 text-gray-600">
-            We combine over 30 years of seeding and reclamation experience to deliver lasting results for every project.
+          <p className="mt-6 text-lg leading-8 text-gray-600 max-w-[490px] lg:max-w-[544px] mx-auto">
+            We bring decades of seeding, restoration, and field application experience to every project.
           </p>
         </div>
 
@@ -107,7 +107,7 @@ export default function Home() {
                     {service.title}
                   </Link>
                 </h3>
-                <p className="mt-5 line-clamp-3 text-sm leading-6 text-gray-600">{service.description}</p>
+                <p className="mt-5 line-clamp-4 text-sm leading-6 text-gray-600">{service.description}</p>
               </div>
             </article>
           ))}
@@ -127,14 +127,14 @@ export default function Home() {
             <div className="grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-3">
               {[
                 {
-                  body: "Summit Seeding transformed our steep, eroding backyard into a stable, green oasis. Their hydroseeding process was fascinating to watch and incredibly effective.",
-                  author: "Sarah J.",
-                  role: "Homeowner"
+                  body: "Summit Seeding did an excellent job with the hydroseeding on our project. Their team was knowledgeable, safety‑focused, and consistently followed through to make sure the work was done right. We appreciated their attention to detail and commitment to delivering a quality product!",
+                  author: "James Robinson",
+                  role: "Project Manager, Staker Parson Materials & Construction"
                 },
                 {
-                  body: "We use Summit for all our post-construction reclamation. They are reliable, compliant with all regulations, and the results speak for themselves.",
-                  author: "Mark T.",
-                  role: "Project Manager, Alpine Construction"
+                  body: "Darrell and his team at Summit Seeding are excellent to work with. They are responsive, knowledgeable, and consistently do a great job taking care of our projects. I highly recommend them to anyone looking for a dependable and professional partner.",
+                  author: "Danny Knighton",
+                  role: "Cutting Edge Landscapes"
                 },
                 {
                   body: "Excellent service on our large-scale erosion control project. The team was professional and the native seed mix they recommended comes in beautifully every year.",
@@ -168,10 +168,10 @@ export default function Home() {
             <h2 className="text-3xl font-serif font-bold tracking-tight text-white sm:text-4xl">
               Ready to transform your landscape?
               <br />
-              Let's build something sustainable together.
+              Let&apos;s build something sustainable together.
             </h2>
             <p className="mx-auto mt-6 max-w-xl text-lg leading-8 text-primary-200">
-              Whether it's a small slope or a massive reclamation project, our team is equipped to handle it with expertise and efficiency.
+              Whether it&apos;s a small slope or a massive reclamation project, our team is equipped to handle it with expertise and efficiency.
             </p>
             <div className="mt-10 flex items-center justify-center gap-x-6">
               <Link

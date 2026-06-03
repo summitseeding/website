@@ -50,15 +50,15 @@ export default async function ServiceDetailPage({ params }) {
 
             {/* Content */}
             <div className="mx-auto max-w-7xl px-6 lg:px-8 py-16 sm:py-20">
+                {/* Gallery (floated right, placed before intro so text wraps beside it) */}
+                <div className="mt-10 mb-8 sm:float-right sm:ml-8 sm:mb-6 sm:mt-0 sm:w-[200px] lg:ml-10 lg:mb-8 lg:mt-0 lg:w-[400px]">
+                    <ServiceGallery images={service.gallery} />
+                </div>
+
                 {/* Intro */}
                 <p className="text-lg leading-8 text-gray-700">
                     {service.intro}
                 </p>
-
-                {/* Gallery (floated right on desktop) */}
-                <div className="mt-10 mb-8 lg:float-right lg:ml-10 lg:mb-8 lg:mt-10 lg:w-[400px]">
-                    <ServiceGallery images={service.gallery} />
-                </div>
 
                 {/* Highlights */}
                 <div className="mt-10">

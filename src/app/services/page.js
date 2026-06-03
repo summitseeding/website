@@ -10,16 +10,16 @@ const services = [
         imageAlt: "Native grass seeding on a restored landscape",
     },
     {
-        title: "Turf Grass Seeding",
+        title: "Turfgrass Seeding",
         slug: "turf-grass-seeding",
-        description: "From residential lawns to commercial properties and athletic fields, our hydroseeding process delivers lush, uniform turf at a fraction of the cost of sod. We select premium turf grass blends matched to your soil, sun exposure, and intended use — ensuring rapid establishment, strong root systems, and a beautiful green finish.",
+        description: "From residential lawns to commercial properties and athletic fields, our hydroseeding process delivers lush, uniform turf at a fraction of the cost of sod. We offer premium turfgrass blends including TWCA certified options that use 30–40% less water—matched to your soil, sun exposure, and intended use for rapid establishment, strong root systems, and a beautiful, resilient finish.",
         image: "/images/hydroseeding.png",
-        imageAlt: "Turf grass hydroseeding application on a residential property",
+        imageAlt: "Turfgrass hydroseeding application on a residential property",
     },
     {
         title: "Erosion Control",
         slug: "erosion-control",
-        description: "Protecting exposed soil is critical on construction sites, steep slopes, and fire-damaged land. We install straw wattles, erosion control blankets, silt fencing, and hydromulch applications to stabilize soil immediately and meet SWPPP compliance requirements. Our solutions prevent sediment runoff, protect waterways, and prepare sites for successful revegetation.",
+        description: "Protecting exposed soil is critical on construction sites, steep slopes, and fire-damaged land. We use bonded fiber matrix (BFM) hydromulch applications to stabilize soil quickly, reduce erosion, and meet SWPPP compliance requirements. Unlike traditional erosion control blankets, BFM provides full soil contact, faster installation, better vegetation establishment, and a safer, wildlife-friendly solution without the long-term issues of netting left on the landscape. Our approach helps prevent sediment runoff, protect waterways, and create stronger long-term revegetation success.",
         image: "/images/erosion-control.png",
         imageAlt: "Erosion control blankets installed on a steep slope",
     },
@@ -48,7 +48,7 @@ const services = [
 
 export const metadata = {
     title: "Hydroseeding & Reclamation Services",
-    description: "Explore our comprehensive native grass seeding, turf grass seeding, erosion control, drill seeding, broadcast seeding, and land reclamation services.",
+    description: "Explore our comprehensive native grass seeding, turfgrass seeding, erosion control, drill seeding, broadcast seeding, and land reclamation services.",
 };
 
 function ServiceCard({ service }) {

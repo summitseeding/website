@@ -42,7 +42,7 @@ export default function ServiceGallery({ images }) {
 
     return (
         <>
-            <div className="grid grid-cols-4 gap-2">
+            <div className="grid grid-cols-4 gap-2 sm:grid-cols-2 sm:gap-1.5 lg:grid-cols-4 lg:gap-2">
                 {images.map((img, index) => (
                     <button
                         key={index}

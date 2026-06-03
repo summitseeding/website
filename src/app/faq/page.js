@@ -92,7 +92,7 @@ export default function FAQPage() {
                         Frequently Asked Questions
                     </h1>
                     <p className="mt-6 text-lg leading-8 text-gray-600">
-                        Everything you need to know about hydroseeding, erosion control, seeding methods, and land reclamation. Can't find what you're looking for?{" "}
+                        Everything you need to know about hydroseeding, erosion control, seeding methods, and land reclamation. Can&apos;t find what you&apos;re looking for?{" "}
                         <Link href="/contact" className="text-primary-600 hover:text-primary-500 font-semibold transition-colors">
                             Reach out to our team
                         </Link>.
